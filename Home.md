@@ -20,6 +20,7 @@ Estudiante de 20 años de ingeniera de sistemas en la pontificia universidad Jav
 
 Estudiante de Ingeniería de Sistemas, 19 años de los cuales 2 ha pertenecido a la Comunidad educativa de la Pontificia Universidad Javeriana. Inspirado, por el mejoramiento de la calidad de vida de las personas y la competitividad de las organizaciones. Rolo de Nacimiento y Santandereano de Corazón. Deportista y Crítico de Contenidos artísticos de todo Tipo. Sin experiencia Laboral en Desarrollo. Ha implementado proyectos Universitarios relacionados con la Ingeniería.
 ### Guasca Nova, David: 
+## ![image](https://user-images.githubusercontent.com/87841287/185158846-facc64ce-f92d-4c91-ad60-c128e36e3a17.png)
 Estudiante de 20 años de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, amante de los animales y fanatico del automovilismo. Con experiencia en proyectos de software desarrollados a lo largo de estos años universitarios.
 ### Ospina Arellano, Angela María:  
 ## ![image](https://user-images.githubusercontent.com/87841287/185032987-2cf4e0d1-e590-4dac-81cb-ebd1f8011f31.png)
