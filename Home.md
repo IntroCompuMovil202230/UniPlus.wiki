@@ -1,7 +1,6 @@
 Bienvenidos a UniPlus wiki!
 
-
-
+Somos DevMobile.
 
 
 los integrantes son:
