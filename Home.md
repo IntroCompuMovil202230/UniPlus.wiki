@@ -13,6 +13,7 @@ Estudiante de 20 años, cursando actualmente sexto semestre de Ingeniería de Si
 
 ### Romero Torres, Juan David:
 ## ![image](https://user-images.githubusercontent.com/87841287/185032770-bcf0f784-f413-46cc-8e54-6b75a4f74b5c.png)
+Estudiante de 20 años de ingeniera de sistemas en la pontificia universidad Javeriana, nacido el 26 de agosto del 2001 en Bogotá, Colombia. Graduado del colegio Claretiano de Bogotá. Experiencia en desarrollo con c++ Java, Python y mysql y estoy cursando el énfasis de desarrollo avanzado de software
 
 ### Traslaviña Fuentes, Jesus: 
 ## ![image](https://user-images.githubusercontent.com/87841287/185032841-45c8800b-2e8e-4a72-b2ba-de7b1a9803d8.png)
