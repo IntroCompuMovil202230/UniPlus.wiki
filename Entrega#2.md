@@ -7,3 +7,6 @@ Diagrama de Clases Actualizado
 Diagrama de Casos de Uso
 
 ![UCUniplus](https://user-images.githubusercontent.com/75964273/196609880-a1e279f2-4d29-460a-abb2-9c0c36f2f724.jpg)
+
+
+[Uni+v2.pdf](https://github.com/IntroCompuMovil202230/UniPlus/files/9817327/Uni%2Bv2.pdf)
